@@ -24,16 +24,16 @@ export default function StepOneForm({ form, setForm, onSubmit }) {
     <form onSubmit={submit} noValidate>
       <h3 className="step-label">Etape 1 - Informations</h3>
 
-      <p className="group-title f" style={d()}>Localisation <span aria-hidden="true"></span></p>
-      <label className="f" style={d()}>Commune / Quartier du bien
+      <p className="group-title f" style={d()}>Localisation <span aria-hidden="true">📍</span></p>
+      <label className="f" style={d()}><span className="lbl">Commune / Quartier du bien</span>
         <select value={form.location} onChange={set('location')} aria-invalid={bad('location')}>
           <option value="">Sélectionnez une commune</option>
           {communes.map(c => <option key={c}>{c}</option>)}
         </select>{err('location')}
       </label>
 
-      <p className="group-title f" style={d()}>Caractéristiques <span aria-hidden="true"></span></p>
-      <label className="f" style={d()}>Type de bien
+      <p className="group-title f" style={d()}>Caractéristiques <span aria-hidden="true">🏡</span></p>
+      <label className="f" style={d()}><span className="lbl">Type de bien</span>
         <select value={form.type} onChange={set('type')} aria-invalid={bad('type')}>
           <option value="">Sélectionnez le type</option>
           {propertyTypes.map(t => <option key={t}>{t}</option>)}
@@ -41,22 +41,22 @@ export default function StepOneForm({ form, setForm, onSubmit }) {
       </label>
 
       <div className="grid-2">
-        <label className="f" style={d()}>Surface (m²)
+        <label className="f" style={d()}><span className="lbl">Surface (m²)</span>
           <input type="number" min="1" inputMode="numeric" placeholder="Ex : 93" value={form.surface} onChange={set('surface')} aria-invalid={bad('surface')} />{err('surface')}
         </label>
-        <label className="f" style={d()}>Voyageurs maximum <span aria-hidden="true"></span>
+        <label className="f" style={d()}><span className="lbl">Voyageurs maximum <span aria-hidden="true">👫</span></span>
           <input type="number" min="1" inputMode="numeric" placeholder="Ex : 5" value={form.capacity} onChange={set('capacity')} aria-invalid={bad('capacity')} />{err('capacity')}
         </label>
-        <label className="f" style={d()}>Chambres <span aria-hidden="true"></span>
+        <label className="f" style={d()}><span className="lbl">Chambres <span aria-hidden="true">🛏️</span></span>
           <select value={form.bedrooms} onChange={set('bedrooms')}>{bedroomOptions.map(([v, l]) => <option key={v} value={v}>{l}</option>)}</select>
         </label>
-        <label className="f" style={d()}>Salles de bain
+        <label className="f" style={d()}><span className="lbl">Salles de bain</span>
           <input type="number" min="1" inputMode="numeric" value={form.bathrooms} onChange={set('bathrooms')} />
         </label>
       </div>
 
       <fieldset className="f" style={d()}>
-        <legend className="group-title">Équipements (optionnel) <span aria-hidden="true"></span></legend>
+        <legend className="group-title">Équipements (optionnel) <span aria-hidden="true">🌲</span></legend>
         <div className="pills">
           {estimationConfig.amenities.map(a => (
             <button type="button" key={a.id} className={`pill${form.amenities.includes(a.id) ? ' active' : ''}`} aria-pressed={form.amenities.includes(a.id)} onClick={() => toggle(a.id)}>{a.label}</button>

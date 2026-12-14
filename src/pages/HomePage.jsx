@@ -60,7 +60,7 @@ export default function HomePage() {
                   <h3>{v.title}</h3>
                   <ValueVisual index={i} />
                   <p>{v.text}</p>
-                  <Link to="/services" className="more">En savoir plus →</Link>
+                  <Link to={v.to} className="more">En savoir plus →</Link>
                 </article></Tilt>
               </Reveal>
             ))}

@@ -32,8 +32,9 @@ const Heads = () => (
 
 export default function ServiceVisual({ index, image, title }) {
   const [n, setN] = useState(0)
-  if (n < EXTS.length) {
-    return <div className="wipe"><img className="svc-photo" src={`${image}.${EXTS[n]}`} alt={title} loading="lazy" onError={() => setN(n + 1)} /></div>
+  const files = /\.(png|jpe?g|webp)$/i.test(image) ? [image] : EXTS.map((e) => `${image}.${e}`)
+  if (n < files.length) {
+    return <div className="wipe"><img className="svc-photo" src={files[n]} alt={title} loading="lazy" onError={() => setN(n + 1)} /></div>
   }
   return <div className="wipe">{index === 0 ? <Doors /> : index === 1 ? <Heads /> : <div className="svc-fallback"><span>{title}</span></div>}</div>
 }

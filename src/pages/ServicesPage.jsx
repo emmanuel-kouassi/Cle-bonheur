@@ -36,7 +36,7 @@ export default function ServicesPage() {
         <div className="container">
           <Reveal><SectionTitle punct="!" sub={servicesIntro}>Gagnez de l'argent</SectionTitle></Reveal>
           {services.map((s, i) => (
-            <article key={s.title} className={`service-row${i % 2 ? ' reverse' : ''}`} data-n={String(i + 1).padStart(2, '0')}>
+            <article key={s.title} id={s.id} className={`service-row${i % 2 ? ' reverse' : ''}`} data-n={String(i + 1).padStart(2, '0')}>
               <Reveal from={i % 2 ? 'right' : 'left'} className="svc-media"><ServiceVisual index={i} image={s.image} title={s.title} /></Reveal>
               <Reveal from={i % 2 ? 'left' : 'right'} delay={150} className="svc-text">
                 <h3>{s.title}</h3>
