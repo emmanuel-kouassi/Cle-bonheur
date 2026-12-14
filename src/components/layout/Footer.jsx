@@ -12,7 +12,7 @@ export default function Footer() {
         <div><strong>Zone d'intervention</strong><p>Rosny-sous-Bois et alentours (Île-de-France)</p></div>
       </div>
       <div className="container footer-legal">
-        © {new Date().getFullYear()} Clé &amp; Bonheur — Mentions légales : à faire (voir avec pegguy) (éditeur, hébergeur, SIRET).
+        © {new Date().getFullYear()} Clé &amp; Bonheur — <Link to="/mentions-legales">Mentions légales</Link>
       </div>
     </footer>
   )

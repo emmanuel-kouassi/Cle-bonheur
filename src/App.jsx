@@ -6,6 +6,7 @@ import HomePage from './pages/HomePage.jsx'
 import ServicesPage from './pages/ServicesPage.jsx'
 import FaqPage from './pages/FaqPage.jsx'
 import ContactPage from './pages/ContactPage.jsx'
+import LegalPage from './pages/LegalPage.jsx'
 
 export default function App() {
   const { pathname } = useLocation()
@@ -19,6 +20,7 @@ export default function App() {
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/faq" element={<FaqPage />} />
           <Route path="/contact" element={<ContactPage />} />
+          <Route path="/mentions-legales" element={<LegalPage />} />
           <Route path="*" element={<HomePage />} />
         </Routes>
       </main>
