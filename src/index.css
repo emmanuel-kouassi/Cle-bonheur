@@ -488,3 +488,15 @@ button.btn, a.btn { font-family: inherit; line-height: 1.2; }
   padding: 0.9rem 1.8rem;
   text-align: center;
 }
+/* Empêche le défilement horizontal causé par les animations d'entrée */
+body { overflow-x: hidden; overflow-x: clip; }
+.where { overflow-x: clip; }
+
+/* Sur mobile, les blocs apparaissent par le bas au lieu de glisser sur le côté */
+@media (max-width: 800px) {
+  .reveal.from-left:not(.in),
+  .reveal.from-right:not(.in),
+  .where-map.reveal.from-left:not(.in) {
+    transform: translateY(32px);
+  }
+}
