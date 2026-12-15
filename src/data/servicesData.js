@@ -41,7 +41,7 @@ export const services = [
     ],
   },
   {
-    id: 'maintenance', title: 'Maintenance', image: '/images/imag-12.webp',
+    id: 'maintenance', title: 'Maintenance', image: '/images/image-12.webp',
     lead: 'Une maintenance complète : votre bien entre de bonnes mains',
     paragraphs: [
       "Notre équipe technique veille à ce que votre location Airbnb soit toujours en parfait état. Petites réparations ou interventions plus importantes : nos artisans qualifiés interviennent rapidement pour garantir le confort de vos voyageurs et préserver la valeur de votre bien dans la durée.",
