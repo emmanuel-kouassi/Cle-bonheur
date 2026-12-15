@@ -33,7 +33,7 @@ export const services = [
     ],
   },
   {
-    id: 'annonce', title: "Création d'une annonce optimisée", image: '/images/image-16.png',
+    id: 'annonce', title: "Création d'une annonce optimisée", image: '/images/image-16.webp',
     lead: 'Des annonces Airbnb qui font la différence, pour booster vos revenus',
     paragraphs: [
       "Nos experts en optimisation mettent en valeur chaque atout de votre bien à travers une annonce pensée pour séduire. Rédaction percutante, photos professionnelles, référencement optimisé : chaque détail est travaillé pour attirer les voyageurs et multiplier les réservations.",
@@ -41,7 +41,7 @@ export const services = [
     ],
   },
   {
-    id: 'maintenance', title: 'Maintenance', image: '/images/image-12.png',
+    id: 'maintenance', title: 'Maintenance', image: '/images/image-12.webp',
     lead: 'Une maintenance complète : votre bien entre de bonnes mains',
     paragraphs: [
       "Notre équipe technique veille à ce que votre location Airbnb soit toujours en parfait état. Petites réparations ou interventions plus importantes : nos artisans qualifiés interviennent rapidement pour garantir le confort de vos voyageurs et préserver la valeur de votre bien dans la durée.",
@@ -49,7 +49,7 @@ export const services = [
     ],
   },
   {
-    id: 'menage-linge', title: 'Coordination du ménage et du linge', image: '/images/image-11.png',
+    id: 'menage-linge', title: 'Coordination du ménage et du linge', image: '/images/image-11.webp',
     lead: "Une propreté irréprochable : l'excellence hôtelière pour vos voyageurs",
     paragraphs: [
       "Nous nous engageons à offrir un logement impeccable à chaque séjour. Après chaque départ, nos équipes de ménage professionnelles réalisent un nettoyage complet, du sol au plafond, avec une attention minutieuse portée à chaque détail.",
